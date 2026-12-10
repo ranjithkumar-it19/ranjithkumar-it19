@@ -1,5 +1,8 @@
-<h1 align="center">RANJITHKUMAR VARADARAJ</h1>
-<p align="center"><strong>AI Full Stack Engineer | Generative AI Engineer</strong></p>
+<!-- Header banner: black background with gold text -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=240&section=header&text=RANJITHKUMAR%20VARADARAJ&fontColor=FFD700&fontSize=44&fontAlignY=38&desc=AI%20Full%20Stack%20Engineer%20%7C%20Generative%20AI%20Engineer&descColor=FFFFFF&descSize=18&descAlignY=58&animation=fadeIn" alt="Ranjithkumar Varadaraj - AI Full Stack Engineer"/>
+</p>
+
 <p align="center"><em>The Dark Knight of Clean Code: guarding your stack from bugs, leaks and runaway token bills.</em></p>
 <p align="center">Kallakurichi, Tamil Nadu, India</p>
 
@@ -13,9 +16,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FFD700&background=000000&center=true&vCenter=true&width=600&lines=I+build+LLM+apps+and+RAG+pipelines;I+ship+AI+agents+and+AI+gateways;I+am+the+Gateway+Gotham+needs." alt="Typing animation"/>
 </p>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=3" alt=""/>
 
-## Origin Story
+<!-- Section: Origin Story -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=ORIGIN%20STORY&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="Origin Story"/>
 
 AI Full Stack Developer with **1+ year** of experience building **LLM-powered applications, RAG pipelines and AI agent workflows** with React.js, Node.js, Python and FastAPI.
 
@@ -25,9 +29,10 @@ AI Full Stack Developer with **1+ year** of experience building **LLM-powered ap
 - **Code of honor:** clean architecture and design patterns
 - **Signal me:** rk0730157@gmail.com
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=3" alt=""/>
 
-## The Utility Belt (Tech Stack)
+<!-- Section: Utility Belt -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=THE%20UTILITY%20BELT&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="The Utility Belt (Tech Stack)"/>
 
 ### Generative AI Arsenal
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-000000?style=flat-square&logo=openai&logoColor=FFD700)
@@ -74,9 +79,10 @@ REST APIs | SQLAlchemy | Alembic
 
 CI/CD | Jaeger | VS Code | IntelliJ IDEA
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=3" alt=""/>
 
-## Missions Completed (Experience)
+<!-- Section: Experience -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=MISSIONS%20COMPLETED&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="Missions Completed (Experience)"/>
 
 | Rank | Base of Operations | Period |
 |------|--------------------|--------|
@@ -86,9 +92,10 @@ CI/CD | Jaeger | VS Code | IntelliJ IDEA
 
 **Current mission at Yakkay Technologies:** building AI-powered web apps end to end (React.js, Node.js, Express.js, MySQL), integrating OpenAI APIs for real-time AI chat, implementing RAG pipelines with LangChain, embeddings and vector databases, and developing AI agents that automate application workflows.
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=3" alt=""/>
 
-## Case Files (Featured Projects)
+<!-- Section: Projects -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=CASE%20FILES&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="Case Files (Featured Projects)"/>
 
 ### TokenGuard AI: AI Token Governance & Cost Optimization Platform
 `FastAPI` `Python` `Next.js 14` `TypeScript` `PostgreSQL` `Redis` `Docker` `Kubernetes` `Terraform` `OpenTelemetry`
@@ -116,9 +123,10 @@ CI/CD | Jaeger | VS Code | IntelliJ IDEA
 - **Portfolio Website**: HTML, CSS, JavaScript
 - **E-Commerce Web App**: Angular, Node.js, Express, MySQL
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=3" alt=""/>
 
-## Training & Credentials
+<!-- Section: Education -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=TRAINING%20%26%20CREDENTIALS&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="Training and Credentials"/>
 
 - **B.Tech, Information Technology**, Bannari Amman Institute of Technology (2019 - 2023), CGPA 8.39
 - **Google AI Professional Certificate**, Google (Coursera)
@@ -126,16 +134,18 @@ CI/CD | Jaeger | VS Code | IntelliJ IDEA
 
 **Languages:** Tamil (Native), English (Professional)
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFD700&height=3" alt=""/>
 
-## Gotham Stats
+<!-- Section: Stats -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=GOTHAM%20STATS&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="Gotham Stats"/>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ranjithkumar-it19&show_icons=true&theme=dark&bg_color=000000&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&border_color=FFD700" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjithkumar-it19&layout=compact&theme=dark&bg_color=000000&title_color=FFD700&text_color=FFFFFF&border_color=FFD700" alt="Top languages"/>
 </p>
 
----
-
-<p align="center"><strong>Gotham needs a hero. Your codebase needs an engineer.</strong></p>
+<!-- Footer banner -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=140&section=footer&text=Gotham%20needs%20a%20hero.%20Your%20codebase%20needs%20an%20engineer.&fontColor=FFD700&fontSize=20&fontAlignY=65" alt="Gotham needs a hero. Your codebase needs an engineer."/>
+</p>
 <p align="center">Thanks for visiting my profile | Happy Coding</p>
