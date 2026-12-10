@@ -57,8 +57,7 @@ LLMs | Prompt Engineering | AI Agents | Embeddings | Vector Databases | Semantic
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=FFD700)
 ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=FFD700)
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=FFD700)
-![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=FFD700)
-![C#](https://img.shields.io/badge/C%23-000000?style=flat-square&logo=csharp&logoColor=FFD700)
+
 
 REST APIs | SQLAlchemy | Alembic
 
