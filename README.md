@@ -140,8 +140,11 @@ CI/CD | Jaeger | VS Code | IntelliJ IDEA
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=GOTHAM%20STATS&fontColor=FFD700&fontSize=24&fontAlignY=50" alt="Gotham Stats"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ranjithkumar-it19&show_icons=true&theme=dark&bg_color=000000&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&border_color=FFD700" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjithkumar-it19&layout=compact&theme=dark&bg_color=000000&title_color=FFD700&text_color=FFFFFF&border_color=FFD700" alt="Top languages"/>
+  <img src="https://img.shields.io/github/followers/ranjithkumar-it19?style=for-the-badge&logo=github&logoColor=FFD700&labelColor=000000&color=FFD700" alt="GitHub followers"/>
+</p>
+
+<p align="center">
+  <img width="90%" src="https://ghchart.rshah.org/000000/ranjithkumar-it19" alt="GitHub contribution chart"/>
 </p>
 
 <!-- Footer banner -->
